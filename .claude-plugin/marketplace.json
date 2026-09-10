@@ -1,5 +1,6 @@
 {
   "name": "tbird-agent-kit",
+  "description": "Taylor Bird's personal Claude Code kit: project work-state and session continuity, planning and debugging, and a coordinated multi-reviewer code-review team.",
   "owner": { "name": "Taylor Bird", "email": "taylor.bird@bumpboxes.com" },
   "plugins": [
     {

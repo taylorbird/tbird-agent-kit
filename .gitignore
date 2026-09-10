@@ -1,0 +1,7 @@
+# Local Claude Code state — machine-specific, never distributed with the kit
+.claude/settings.local.json
+.claude/work/
+.claude/archive/
+.claude/learnings/
+
+.DS_Store
