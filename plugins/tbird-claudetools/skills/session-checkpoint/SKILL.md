@@ -109,3 +109,20 @@ per-file report of what changed (or that it skipped the file).
 Check the per-file report — fix anything it got wrong yourself, including the
 current.md size contract — then say:
 "Checkpointed. Next session: {first next action}"
+
+## 5. Suggest a session name
+
+Claude Code titles a session once, from its first prompt, and never updates
+it — so the session list rarely says what a session actually did. Nothing can
+rename a session automatically mid-session (hooks can't run `/rename`, and the
+model has no rename tool), so end with a one-line suggestion the user can copy:
+
+> Rename this session? Suggested:
+> ```
+> /rename {name}
+> ```
+
+`{name}`: project + what THIS session did, in plain words, about 50 characters
+or fewer (e.g. `Dev Dashboard — portfolio modes, period targets, deploy`). Name
+the work, not the process ("checkpoint", "resume"). Just a suggestion — never
+block on it or ask again.

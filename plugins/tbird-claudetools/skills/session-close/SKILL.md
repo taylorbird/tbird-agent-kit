@@ -51,6 +51,17 @@ before proceeding — the all-clear must not race the checkpoint write.
 ## 4. All-clear
 
 Confirm in one short block: what was stopped, what was left running (and
-why), checkpoint status. End with: "All clear — safe to exit."
+why), checkpoint status. Unless a checkpoint in this close-out already
+suggested one, add a session-name suggestion the user can copy before
+quitting (same rule as session-checkpoint step 5: project + what this session
+did, plain words, about 50 characters or fewer, the work rather than the
+process):
+
+> Rename this session? Suggested:
+> ```
+> /rename {name}
+> ```
+
+End with: "All clear — safe to exit."
 
 (You cannot exit Claude Code yourself; the user quits with /exit or Ctrl+C.)
