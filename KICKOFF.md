@@ -35,7 +35,7 @@ script.
       (migrate `~/.claude/commands/session-status.md`)
 - [ ] Commit + push
 - [ ] Install & test. NOTE: default `github.com` SSH on this machine resolves to
-      the WORK account (`taylorbirdbumphealth`), which can't read this personal
+      a different (work) account, which can't read this personal
       repo. Use the personal SSH alias URL, not the `owner/repo` shorthand:
       `/plugin marketplace add git@github.com-personal:taylorbird/tbird-agent-kit.git`
       then `/plugin install tbird-claudetools@tbird-agent-kit`

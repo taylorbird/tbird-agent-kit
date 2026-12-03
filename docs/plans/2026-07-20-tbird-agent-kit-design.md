@@ -41,7 +41,7 @@ tbird-agent-kit/                          ← private GitHub repo, IS the market
 ```json
 {
   "name": "tbird-agent-kit",
-  "owner": { "name": "Taylor Bird", "email": "taylor.bird@bumpboxes.com" },
+  "owner": { "name": "Taylor Bird", "email": "611130+taylorbird@users.noreply.github.com" },
   "plugins": [
     {
       "name": "tbird-claudetools",
